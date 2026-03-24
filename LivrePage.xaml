@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Projet_Biblio.LivrePage"
+            Shell.TitleColor="White"
+             Title="LivrePage"
+             BackgroundColor="Black"
+             >
+    
+    
+
+    <ListView x:Name="lvLivres" RowHeight="120" >
+        <ListView.ItemTemplate>
+            
+            
+            
+    
+                    <Grid Padding="10" 
+                          ColumnDefinitions="100,*">
+                        <Image Source="{Binding Image}" 
+                               WidthRequest="80" 
+                               HeightRequest="80"/>
+                        
+                        
+                        <StackLayout Grid.Column="1">
+                            <Label Text="{Binding Titre}" 
+                                   FontAttributes="Bold"
+                                   TextColor="White"/>
+                            <Label Text="{Binding Auteur}"
+                                   FontSize="12" 
+                                   TextColor="White"/>
+                            <Label Text="{Binding Prix}" 
+                                   FontSize="12"  
+                                   TextColor="White"/>
+                            
+                            <Label IsVisible="False" 
+                                   x:Name ="vide"/> 
+                        </StackLayout>
+                    </Grid>
+
+        </ListView.ItemTemplate>
+    </ListView>
+
+</ContentPage>

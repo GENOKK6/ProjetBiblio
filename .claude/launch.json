@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "API Biblio",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": [
+        "run",
+        "--project",
+        "C:/Users/gospe/OneDrive/Dokumenty/BTS SIO SLAM/BTS SIO SLAM/Année 2/Programmation/C# Hamidou/API Biblio/API Biblio.csproj",
+        "--launch-profile",
+        "http"
+      ],
+      "port": 5089
+    }
+  ]
+}

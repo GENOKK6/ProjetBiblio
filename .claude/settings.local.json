@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/gospe/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/424ce12e-9462-4e65-bfcd-734d52457eba/2f90b15e-37ec-475e-a63a-d3c3e385f62d/skills/docx/**)",
+      "Bash(python scripts/office/soffice.py --headless --convert-to docx \"C:/Users/gospe/Downloads/Projet MAUI-Etudiant.odt\")",
+      "Bash(py --version)",
+      "Bash(pandoc \"C:/Users/gospe/Downloads/Projet MAUI-Etudiant.odt\" -t markdown)",
+      "Read(//c/tmp/**)",
+      "Bash(cp \"C:/Users/gospe/Downloads/Projet MAUI-Etudiant.odt\" ./projet.odt)",
+      "Bash(unzip -o projet.odt content.xml -d ./odt_extract/)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
